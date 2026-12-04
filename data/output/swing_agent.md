@@ -1,94 +1,89 @@
-# Swing Trade Agent — setups for the session after 2026-12-03
+# Swing Trade Agent — setups for the session after 2026-12-04
 
-_Generated 2026-12-04 11:02 IST · Universe: Nifty 500 (495 stocks) · Capital ₹500,000_
+_Generated 2026-12-04 23:00 IST · Universe: Nifty 500 (495 stocks) · Capital ₹500,000_
 
-**Morning run 11:02 IST — setups from the 2026-12-03 close, with live status today**
+**Afternoon run 22:59 IST — PROVISIONAL: today's candle is not final until 15:30**
 
-## Market regime: 🟢 BULLISH (risk × 1)
+## Market regime: 🟡 NEUTRAL (risk × 0.5)
 
-- Nifty 50: 25,648.50 (+7.72% 20D)
+- Nifty 50: 25,698.90 (+7.25% 20D)
 - Nifty above 50-EMA, above 200-EMA; 50-EMA rising.
-- Breadth: 55% of universe above 50-EMA.
-- Verdicts: BUY NOW 6 · BUY 0 · WATCH 18 · AVOID 0 · SKIP 452
+- Breadth: 54% of universe above 50-EMA.
+- Neutral regime → position risk halved.
+- Verdicts: BUY NOW 6 · BUY 0 · WATCH 19 · AVOID 0 · SKIP 451
 
 ## Next-session setups (6)
 
 | # | Symbol | Action | Setup | Grade | Close | Entry ≥ | Don't chase > | Stop | Stop % | T1 (R) | T2 (R) | Qty | At risk | Score |
 |---:|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | **UNOMINDA** | BUY NOW | Breakout | Unconfirmed | 1,430.00 | 1,450.45 | 1,479.45 | 1,388.40 | 4.3% | 1,574.55 (2R) | 1,636.60 (3R) | 51 | ₹3,165 | 94 |
-| 2 | **ACUTAAS** | BUY NOW | Pre-Breakout | — | 4,135.00 | 4,180.40 | 4,264.00 | 3,957.05 | 5.3% | 4,627.10 (2R) | 4,850.45 (3R) | 17 | ₹3,797 | 90 |
-| 3 | **KAJARIACER** | BUY NOW | Pre-Breakout | — | 1,237.70 | 1,249.20 | 1,274.15 | 1,200.20 | 3.9% | 1,347.20 (2R) | 1,396.20 (3R) | 60 | ₹2,940 | 89 |
-| 4 | **SUNTV** | BUY NOW | Pullback | — | 655.00 | 660.80 | 674.00 | 615.90 | 6.8% | 750.60 (2R) | 795.50 (3R) | 111 | ₹4,984 | 86 |
-| 5 | **INDHOTEL** | BUY NOW | Pre-Breakout | — | 901.90 | 928.00 | 946.55 | 894.85 | 3.6% | 994.30 (2R) | 1,027.45 (3R) | 80 | ₹2,652 | 86 |
-| 6 | **GAIL** | BUY NOW | Pre-Breakout | — | 189.96 | 192.75 | 196.60 | 186.50 | 3.2% | 205.25 (2R) | 211.50 (3R) | 389 | ₹2,431 | 83 |
-
-### Live status today
-
-- **UNOMINDA** — Not triggered — needs ≥ 1,450.45 (now 1,409.70)
-- **ACUTAAS** — TRIGGERED — now +0.2R
-- **KAJARIACER** — TRIGGERED — now -0.3R
-- **SUNTV** — Not triggered — needs ≥ 660.80 (now 645.80)
-- **INDHOTEL** — Not triggered — needs ≥ 928.00 (now 897.10)
-- **GAIL** — Not triggered — needs ≥ 192.75 (now 190.23)
+| 1 | **MANKIND** | BUY NOW | Pre-Breakout | — | 2,750.00 | 2,780.20 | 2,835.80 | 2,690.35 | 3.2% | 2,959.90 (2R) | 3,049.75 (3R) | 26 | ₹2,336 | 92 |
+| 2 | **INDHOTEL** | BUY NOW | Pre-Breakout | — | 905.85 | 927.95 | 946.50 | 895.45 | 3.5% | 992.95 (2R) | 1,025.45 (3R) | 76 | ₹2,470 | 90 |
+| 3 | **RBLBANK** | BUY NOW | Breakout | Unconfirmed | 408.90 | 412.25 | 420.45 | 394.20 | 4.4% | 448.35 (2R) | 466.40 (3R) | 138 | ₹2,491 | 87 |
+| 4 | **GAIL** | BUY NOW | Pre-Breakout | — | 192.28 | 192.75 | 196.60 | 186.50 | 3.2% | 205.25 (2R) | 211.50 (3R) | 389 | ₹2,431 | 85 |
+| 5 | **PWL** | BUY NOW | Pre-Breakout | — | 139.08 | 142.55 | 145.40 | 133.90 | 6.1% | 159.85 (2R) | 168.50 (3R) | 289 | ₹2,500 | 84 |
+| 6 | **STARHEALTH** | BUY NOW | Breakout | Unconfirmed | 589.00 | 596.85 | 608.75 | 569.40 | 4.6% | 651.75 (2R) | 679.20 (3R) | 91 | ₹2,498 | 84 |
 
 **Execution rules:** buy-stop at the entry trigger · skip if the open gaps above the “don't chase” price · cancel if not triggered within 2 sessions · exit if T1 isn't hit within 5 sessions · book part at T1, trail the stop to entry.
 
 ### Risk notes
 
-- **UNOMINDA** — Rich valuation: P/E 62 > 60 — less margin for error on bad news.
-- **ACUTAAS** — Rich valuation: P/E 79 > 60 — less margin for error on bad news.
-- **SUNTV** — High volatility (ATR 4.6% of price).
-- **SUNTV** — 52-week high 713.85 is only 1.18R above entry — T1 faces overhead supply.
+- **RBLBANK** — Still below the 60-day closing high — major resistance overhead.
+- **RBLBANK** — 52-week high 429.60 is only 0.96R above entry — T1 faces overhead supply.
+- **PWL** — High volatility (ATR 4.1% of price).
+- **PWL** — Rich valuation: P/E 480 > 60 — less margin for error on bad news.
+- **PWL** — 52-week high 159.43 is only 1.95R above entry — T1 faces overhead supply.
+- **STARHEALTH** — 52-week high 624.90 is only 1.02R above entry — T1 faces overhead supply.
 
-## Watchlist (18)
+## Watchlist (19)
 
 | Symbol | Action | Setup | Score | Why not a setup |
 |---|---|---|---:|---|
-| FSL | WATCH | Pullback | 84 | relative strength 64 < 65 |
-| ADANIPORTS | WATCH | Pre-Breakout | 82 | portfolio: max open positions (6) reached |
-| COFORGE | WATCH | Pullback | 82 | relative strength 59 < 65 |
-| ANANDRATHI | WATCH | Pre-Breakout | 81 | portfolio: max open positions (6) reached |
-| ASTERDM | WATCH | Pullback | 80 | relative strength 59 < 65 |
-| NETWEB | WATCH | Breakout | 79 | relative strength 38 < 65 |
+| COFORGE | WATCH | Pre-Breakout | 83 | portfolio: max open positions (6) reached |
+| HCLTECH | WATCH | Pre-Breakout | 83 | portfolio: max open positions (6) reached |
+| KPRMILL | WATCH | Pre-Breakout | 82 | relative strength 64 < 65 |
+| PNBHOUSING | WATCH | Pullback | 81 | relative strength 64 < 65 |
+| LGEINDIA | WATCH | Pullback | 81 | portfolio: max open positions (6) reached |
 | CIPLA | WATCH | Pre-Breakout | 79 | portfolio: max open positions (6) reached |
-| NYKAA | WATCH | Pre-Breakout | 79 | relative strength 64 < 65 |
-| ZYDUSLIFE | WATCH | Pullback | 78 | relative strength 47 < 65 |
-| DRREDDY | WATCH | Pre-Breakout | 78 | portfolio: max open positions (6) reached |
-| NUVAMA | WATCH | Pullback | 78 | relative strength 58 < 65 |
-| PIDILITIND | WATCH | Pre-Breakout | 77 | relative strength 53 < 65 |
-| URBANCO | WATCH | Breakout | 76 | portfolio: max open positions (6) reached |
-| MANKIND | WATCH | Pre-Breakout | 75 | portfolio: max open positions (6) reached |
-| BHARTIARTL | WATCH | Pullback | 71 | portfolio: max open positions (6) reached |
-| CHOLAFIN | WATCH | Pullback | 69 | relative strength 50 < 65 |
-| PAYTM | WATCH | Pullback | 66 | relative strength 60 < 65 |
-| ETERNAL | WATCH | Pre-Breakout | 65 | portfolio: max open positions (6) reached |
+| INDIANB | WATCH | Pullback | 79 | portfolio: max open positions (6) reached |
+| LENSKART | WATCH | Pullback | 78 | portfolio: max open positions (6) reached |
+| ABCAPITAL | WATCH | Pre-Breakout | 76 | portfolio: max open positions (6) reached |
+| TMCV | WATCH | Pullback | 75 | relative strength 50 < 65 |
+| HEROMOTOCO | WATCH | Pullback | 75 | relative strength 47 < 65 |
+| DRREDDY | WATCH | Pre-Breakout | 73 | portfolio: max open positions (6) reached |
+| MARICO | WATCH | Pre-Breakout | 68 | portfolio: max open positions (6) reached |
+| NAUKRI | WATCH | Pre-Breakout | 68 | relative strength 36 < 65 |
+| RADICO | WATCH | Pullback | 67 | relative strength 64 < 65 |
+| PERSISTENT | WATCH | Pullback | 66 | relative strength 65 < 65 |
+| PAYTM | WATCH | Pullback | 65 | portfolio: max open positions (6) reached |
+| ETERNAL | WATCH | Pre-Breakout | 64 | portfolio: max open positions (6) reached |
+| FEDERALBNK | WATCH | Pullback | 64 | relative strength 65 < 65 |
 
 ## Strongest sectors
 
 | Sector | 3M median % | Breadth % | Score |
 |---|---:|---:|---:|
-| Realty | +2.3 | 91 | 100 |
-| Healthcare | +3.2 | 82 | 95 |
-| Media Entertainment & Publication | +8.2 | 50 | 90 |
-| Fast Moving Consumer Goods | -0.2 | 64 | 85 |
-| Automobile and Auto Components | -0.7 | 60 | 80 |
+| Realty | +4.2 | 91 | 100 |
+| Healthcare | +4.1 | 80 | 95 |
+| Media Entertainment & Publication | +9.6 | 50 | 90 |
+| Fast Moving Consumer Goods | +2.2 | 68 | 85 |
+| Services | +5.5 | 62 | 80 |
 
 ## Data quality — 12 excluded
 
-- BHARATCOAL: insufficient_history:215<220
-- CMPDI: insufficient_history:168<220
-- CLEANMAX: insufficient_history:186<220
-- FRACTAL: insufficient_history:196<220
+- BHARATCOAL: insufficient_history:216<220
+- CMPDI: insufficient_history:169<220
+- CLEANMAX: insufficient_history:187<220
+- FRACTAL: insufficient_history:197<220
 - HEGAM: extreme_move:62.6%_on_2026-09-07 (unadjusted split/bonus?)
 - POLICYBZR: extreme_move:36.0%_on_2026-09-24 (unadjusted split/bonus?)
 - TRENT: extreme_move:33.0%_on_2026-01-01 (unadjusted split/bonus?)
-- VAML: insufficient_history:118<220
-- VISL: insufficient_history:118<220
+- VAML: insufficient_history:119<220
+- VISL: insufficient_history:119<220
 - VEDL: extreme_move:64.9%_on_2026-04-30 (unadjusted split/bonus?)
-- VOGL: insufficient_history:118<220
-- VEDPOWER: insufficient_history:118<220
+- VOGL: insufficient_history:119<220
+- VEDPOWER: insufficient_history:119<220
 
 ---
-Sources: Yahoo Finance (adjusted daily OHLCV, fundamentals, calendar), NSE bhavcopy 2026-12-03 (close cross-check), setups from last completed session; today's live candle used only for status (495 symbols), 7 clearly illiquid stocks skipped before indicators, pandas-ta-classic indicator confluence
+Sources: Yahoo Finance (adjusted daily OHLCV, fundamentals, calendar), prefetched history + live refresh of 487 liquid stocks at 23:00:13 IST, NSE bhavcopy 2026-12-04 (close cross-check), 7 clearly illiquid stocks skipped before indicators, pandas-ta-classic indicator confluence
 
 > Research output only — not investment advice and not an order. Verify prices, results dates and liquidity before trading; size positions to your own risk tolerance.
