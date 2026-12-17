@@ -1,8 +1,8 @@
 # Swing Trade Agent — setups for the session after 2026-12-17
 
-_Generated 2026-12-17 16:45 IST · Universe: Nifty 500 (496 stocks) · Capital ₹500,000_
+_Generated 2026-12-17 20:58 IST · Universe: Nifty 500 (496 stocks) · Capital ₹500,000_
 
-**Morning run 16:45 IST — setups from the 2026-12-17 close, with live status today**
+**Afternoon run 20:57 IST — PROVISIONAL: today's candle is not final until 15:30**
 
 ## Market regime: 🟡 NEUTRAL (risk × 0.5)
 
@@ -23,15 +23,6 @@ _Generated 2026-12-17 16:45 IST · Universe: Nifty 500 (496 stocks) · Capital �
 | 5 | **NYKAA** | BUY NOW | Pre-Breakout | — | 379.10 | 385.60 | 393.30 | 370.55 | 3.9% | 415.70 (2R) | 430.75 (3R) | 166 | ₹2,498 | 90 |
 | 6 | **HONASA** | BUY NOW | Pre-Breakout | — | 558.85 | 574.05 | 585.50 | 543.75 | 5.3% | 634.65 (2R) | 664.95 (3R) | 82 | ₹2,485 | 89 |
 
-### Live status today
-
-- **KPRMILL** — Not triggered — needs ≥ 1,281.00 (now 1,258.20)
-- **APOLLOHOSP** — Not triggered — needs ≥ 9,686.95 (now 9,575.50)
-- **MARICO** — Not triggered — needs ≥ 962.75 (now 957.35)
-- **ZYDUSLIFE** — Not triggered — needs ≥ 1,360.70 (now 1,333.50)
-- **NYKAA** — Not triggered — needs ≥ 385.60 (now 379.10)
-- **HONASA** — Not triggered — needs ≥ 574.05 (now 558.85)
-
 **Execution rules:** buy-stop at the entry trigger · skip if the open gaps above the “don't chase” price · cancel if not triggered within 2 sessions · exit if T1 isn't hit within 5 sessions · book part at T1, trail the stop to entry.
 
 ### Risk notes
@@ -39,7 +30,7 @@ _Generated 2026-12-17 16:45 IST · Universe: Nifty 500 (496 stocks) · Capital �
 - **KPRMILL** — 52-week high 1331.08 is only 0.84R above entry — T1 faces overhead supply.
 - **APOLLOHOSP** — RSI 71 — short-term overbought.
 - **APOLLOHOSP** — Rich valuation: P/E 61 > 60 — less margin for error on bad news.
-- **MARICO** — Rich valuation: P/E 61 > 60 — less margin for error on bad news.
+- **MARICO** — Rich valuation: P/E 62 > 60 — less margin for error on bad news.
 - **ZYDUSLIFE** — RSI 74 — short-term overbought.
 - **NYKAA** — Rich valuation: P/E 338 > 60 — less margin for error on bad news.
 - **HONASA** — Rich valuation: P/E 66 > 60 — less margin for error on bad news.
@@ -98,6 +89,6 @@ _Generated 2026-12-17 16:45 IST · Universe: Nifty 500 (496 stocks) · Capital �
 - VEDPOWER: insufficient_history:128<220
 
 ---
-Sources: Yahoo Finance (adjusted daily OHLCV, fundamentals, calendar), NSE bhavcopy 2026-12-17 (close cross-check), 7 clearly illiquid stocks skipped before indicators, pandas-ta-classic indicator confluence
+Sources: Yahoo Finance (adjusted daily OHLCV, fundamentals, calendar), prefetched history + live refresh of 488 liquid stocks at 20:57:47 IST, NSE bhavcopy 2026-12-17 (close cross-check), 7 clearly illiquid stocks skipped before indicators, pandas-ta-classic indicator confluence
 
 > Research output only — not investment advice and not an order. Verify prices, results dates and liquidity before trading; size positions to your own risk tolerance.

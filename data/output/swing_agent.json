@@ -1,13 +1,14 @@
 {
   "as_of": "2026-12-17",
-  "generated_at": "2026-12-17 16:45 IST",
-  "session": "morning",
-  "session_label": "Morning run 16:45 IST — setups from the 2026-12-17 close, with live status today",
+  "generated_at": "2026-12-17 20:58 IST",
+  "session": "afternoon",
+  "session_label": "Afternoon run 20:57 IST — PROVISIONAL: today's candle is not final until 15:30",
   "capital": 500000.0,
   "universe_size": 496,
   "universe_name": "Nifty 500",
   "data_sources": [
     "Yahoo Finance (adjusted daily OHLCV, fundamentals, calendar)",
+    "prefetched history + live refresh of 488 liquid stocks at 20:57:47 IST",
     "NSE bhavcopy 2026-12-17 (close cross-check)",
     "7 clearly illiquid stocks skipped before indicators",
     "pandas-ta-classic indicator confluence"
@@ -81,8 +82,8 @@
         "conf_volume": 83.3,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 1,281.00 (now 1,258.20)",
-      "today_last": 1258.199951171875,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -339,8 +340,8 @@
         "conf_volume": 94.4,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 9,686.95 (now 9,575.50)",
-      "today_last": 9575.5,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -506,7 +507,7 @@
         },
         {
           "rule": "fund:P/E",
-          "value": 61.23,
+          "value": 61.16,
           "threshold": "<= 80",
           "passed": true,
           "note": ""
@@ -598,8 +599,8 @@
         "conf_volume": 88.9,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 962.75 (now 957.35)",
-      "today_last": 957.3499755859375,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -765,7 +766,7 @@
         },
         {
           "rule": "fund:P/E",
-          "value": 61.45,
+          "value": 61.53,
           "threshold": "<= 80",
           "passed": true,
           "note": ""
@@ -800,7 +801,7 @@
         }
       ],
       "risks": [
-        "Rich valuation: P/E 61 > 60 — less margin for error on bad news."
+        "Rich valuation: P/E 62 > 60 — less margin for error on bad news."
       ]
     },
     {
@@ -856,8 +857,8 @@
         "conf_volume": 94.4,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 1,360.70 (now 1,333.50)",
-      "today_last": 1333.5,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -1030,7 +1031,7 @@
         },
         {
           "rule": "fund:P/E",
-          "value": 31.86,
+          "value": 31.8,
           "threshold": "<= 80",
           "passed": true,
           "note": ""
@@ -1121,8 +1122,8 @@
         "conf_volume": 100.0,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 385.60 (now 379.10)",
-      "today_last": 379.1000061035156,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -1379,8 +1380,8 @@
         "conf_volume": 88.9,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 574.05 (now 558.85)",
-      "today_last": 558.8499755859375,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -1700,7 +1701,7 @@
         "eps_growth_pct": 49.4,
         "profit_margin_pct": 46.0,
         "pe": 55.14486,
-        "market_cap_cr": 146591.1345152,
+        "market_cap_cr": 146133.6014848,
         "trailing_eps": 4.28,
         "loss_making": false
       },
@@ -1767,9 +1768,9 @@
         "revenue_growth_pct": 23.9,
         "eps_growth_pct": 33.900000000000006,
         "profit_margin_pct": 10.8100004,
-        "pe": 27.502512,
+        "pe": 27.83815,
         "market_cap_cr": 110248.1588224,
-        "trailing_eps": 69.67,
+        "trailing_eps": 68.83,
         "loss_making": false
       },
       "events": {
@@ -1903,9 +1904,9 @@
         "revenue_growth_pct": 11.5,
         "eps_growth_pct": 4.3999999999999995,
         "profit_margin_pct": 13.129,
-        "pe": 16.475842,
+        "pe": 16.025349,
         "market_cap_cr": 12779.8583296,
-        "trailing_eps": 34.15,
+        "trailing_eps": 35.11,
         "loss_making": false
       },
       "events": {
@@ -2107,9 +2108,9 @@
         "revenue_growth_pct": 25.6,
         "eps_growth_pct": 25.8,
         "profit_margin_pct": 8.555,
-        "pe": 20.228207,
+        "pe": 20.030972,
         "market_cap_cr": 419354.1947392,
-        "trailing_eps": 172.65,
+        "trailing_eps": 174.35,
         "loss_making": false
       },
       "events": {
@@ -2445,9 +2446,9 @@
         "revenue_growth_pct": -1.0999999999999999,
         "eps_growth_pct": -35.0,
         "profit_margin_pct": 10.351,
-        "pe": 42.01437,
+        "pe": 42.424664,
         "market_cap_cr": 122839.9706112,
-        "trailing_eps": 36.19,
+        "trailing_eps": 35.84,
         "loss_making": false
       },
       "events": {
@@ -2647,9 +2648,9 @@
         "revenue_growth_pct": 63.1,
         "eps_growth_pct": null,
         "profit_margin_pct": 15.681999999999999,
-        "pe": 25.483454,
+        "pe": 25.055923,
         "market_cap_cr": 76800.294912,
-        "trailing_eps": 38.68,
+        "trailing_eps": 39.34,
         "loss_making": false
       },
       "events": {
