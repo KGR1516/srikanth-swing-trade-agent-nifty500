@@ -1,14 +1,15 @@
 {
   "as_of": "2026-12-18",
-  "generated_at": "2026-12-18 16:17 IST",
-  "session": "morning",
-  "session_label": "Morning run 16:17 IST — setups from the 2026-12-18 close, with live status today",
+  "generated_at": "2026-12-18 20:57 IST",
+  "session": "afternoon",
+  "session_label": "Afternoon run 20:56 IST — PROVISIONAL: today's candle is not final until 15:30",
   "capital": 500000.0,
   "universe_size": 496,
   "universe_name": "Nifty 500",
   "data_sources": [
     "Yahoo Finance (adjusted daily OHLCV, fundamentals, calendar)",
-    "NSE bhavcopy 2026-12-17 (close cross-check)",
+    "prefetched history + live refresh of 488 liquid stocks at 20:57:14 IST",
+    "NSE bhavcopy 2026-12-18 (close cross-check)",
     "7 clearly illiquid stocks skipped before indicators",
     "pandas-ta-classic indicator confluence"
   ],
@@ -81,8 +82,8 @@
         "conf_volume": 94.4,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 1,625.35 (now 1,596.20)",
-      "today_last": 1596.199951171875,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -339,8 +340,8 @@
         "conf_volume": 94.4,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 9,738.05 (now 9,628.00)",
-      "today_last": 9628.0,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -598,8 +599,8 @@
         "conf_volume": 77.8,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 1,280.90 (now 1,258.90)",
-      "today_last": 1258.9000244140625,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -856,8 +857,8 @@
         "conf_volume": 94.4,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 583.35 (now 572.30)",
-      "today_last": 572.2999877929688,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -1114,8 +1115,8 @@
         "conf_volume": 100.0,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 247.75 (now 246.12)",
-      "today_last": 246.1199951171875,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -1372,8 +1373,8 @@
         "conf_volume": 100.0,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 388.00 (now 385.00)",
-      "today_last": 385.0,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -2823,7 +2824,7 @@
         "eps_growth_pct": 21.3,
         "profit_margin_pct": 26.532,
         "pe": 19.157377,
-        "market_cap_cr": 1352791.9099904,
+        "market_cap_cr": 1352905.4707712,
         "trailing_eps": 45.75,
         "loss_making": false
       },

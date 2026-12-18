@@ -1,8 +1,8 @@
 # Swing Trade Agent — setups for the session after 2026-12-18
 
-_Generated 2026-12-18 16:17 IST · Universe: Nifty 500 (496 stocks) · Capital ₹500,000_
+_Generated 2026-12-18 20:57 IST · Universe: Nifty 500 (496 stocks) · Capital ₹500,000_
 
-**Morning run 16:17 IST — setups from the 2026-12-18 close, with live status today**
+**Afternoon run 20:56 IST — PROVISIONAL: today's candle is not final until 15:30**
 
 ## Market regime: 🟡 NEUTRAL (risk × 0.5)
 
@@ -22,15 +22,6 @@ _Generated 2026-12-18 16:17 IST · Universe: Nifty 500 (496 stocks) · Capital �
 | 4 | **HONASA** | BUY NOW | Breakout | Unconfirmed | 572.30 | 583.35 | 595.00 | 552.70 | 5.2% | 644.65 (2R) | 675.30 (3R) | 81 | ₹2,483 | 92 |
 | 5 | **GROWW** | BUY NOW | Breakout | Unconfirmed | 246.12 | 247.75 | 252.70 | 236.50 | 4.5% | 270.25 (2R) | 281.50 (3R) | 222 | ₹2,498 | 92 |
 | 6 | **NYKAA** | BUY NOW | Breakout | Unconfirmed | 385.00 | 388.00 | 395.75 | 373.05 | 3.9% | 417.90 (2R) | 432.85 (3R) | 167 | ₹2,497 | 92 |
-
-### Live status today
-
-- **MEDANTA** — Not triggered — needs ≥ 1,625.35 (now 1,596.20)
-- **APOLLOHOSP** — Not triggered — needs ≥ 9,738.05 (now 9,628.00)
-- **KPRMILL** — Not triggered — needs ≥ 1,280.90 (now 1,258.90)
-- **HONASA** — Not triggered — needs ≥ 583.35 (now 572.30)
-- **GROWW** — Not triggered — needs ≥ 247.75 (now 246.12)
-- **NYKAA** — Not triggered — needs ≥ 388.00 (now 385.00)
 
 **Execution rules:** buy-stop at the entry trigger · skip if the open gaps above the “don't chase” price · cancel if not triggered within 2 sessions · exit if T1 isn't hit within 5 sessions · book part at T1, trail the stop to entry.
 
@@ -99,6 +90,6 @@ _Generated 2026-12-18 16:17 IST · Universe: Nifty 500 (496 stocks) · Capital �
 - VEDPOWER: insufficient_history:129<220
 
 ---
-Sources: Yahoo Finance (adjusted daily OHLCV, fundamentals, calendar), NSE bhavcopy 2026-12-17 (close cross-check), 7 clearly illiquid stocks skipped before indicators, pandas-ta-classic indicator confluence
+Sources: Yahoo Finance (adjusted daily OHLCV, fundamentals, calendar), prefetched history + live refresh of 488 liquid stocks at 20:57:14 IST, NSE bhavcopy 2026-12-18 (close cross-check), 7 clearly illiquid stocks skipped before indicators, pandas-ta-classic indicator confluence
 
 > Research output only — not investment advice and not an order. Verify prices, results dates and liquidity before trading; size positions to your own risk tolerance.
